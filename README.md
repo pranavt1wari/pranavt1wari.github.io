@@ -1,21 +1,23 @@
 # Pranav Tiwari — Portfolio
 
-Static portfolio featuring NetSage AI, MATES, Heavy Equipment Pricing, Fraud Detection, and U-Net segmentation.
+A static, responsive portfolio with project case studies and a local knowledge-based chat guide.
 
-Live: https://pranavt1wari.github.io
+Live: https://pranavt1wari.github.io/
+
+## Run locally
+
+```sh
+python3 -m http.server 4173
+```
+
+Open http://localhost:4173. No build step or API key is required.
 
 ## Edit
 
-Update `index.html` for content, `style.css` for design, and `script.js` for the footer year. No dependencies or build step are needed. Google Fonts is optional; system fonts are used as fallbacks.
+- `index.html`: profile, resume sections, project cards
+- `projects.js`: problem statements, implementation, examples, results, source links
+- `knowledge.js`: curated chatbot facts and retrieval
+- `chat.js`: chat interface
+- `style.css`: responsive light-grid design
 
-## Preview
-
-Run `python3 -m http.server 4173` in this directory and visit http://localhost:4173.
-
-## Hosting
-
-GitHub Pages publishes from the root of the main branch. Push changes to main to update the website. Hosting for this public repository is available on GitHub Free.
-
-## Content notes
-
-Project summaries are based on their public repository READMEs. Model scores and competition placement are repository-reported, not independently reproduced. Illustrations are original diagrams, not product screenshots. MATES is described as a prototype; NetSage uses synthetic demonstration inputs.
+Code examples are labeled as illustrative except the attributed FraudPredictor excerpt. Metrics identify their source and scope. Embedded demos are deferred. The chatbot uses local curated answers, not remote AI inference.
