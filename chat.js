@@ -4,7 +4,7 @@ const launcher=document.getElementById('chat-launcher');
 const log=document.getElementById('chat-log');
 const input=document.getElementById('chat-question');
 let previous=[],returnFocus=launcher;
-const welcome='Hi, I’m Pranav’s portfolio guide. I can help you explore his experience, skills, projects, and interests. My answers come from his resume and project notes—not a live AI model.';
+const welcome='Hi, I’m Pranav’s portfolio guide. I can help you explore his experience, skills, projects, and interests.';
 function addMessage(role,text,sources=[]){
  const message=document.createElement('div');message.className='chat-message '+role;
  const label=document.createElement('span');label.className='message-label';label.textContent=role==='user'?'YOU':'PORTFOLIO GUIDE';message.append(label);
